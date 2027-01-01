@@ -1,5 +1,6 @@
 import React, { useCallback, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 import { LoadingScreen } from './components/LoadingScreen';
 import { ScrollProgress } from './components/ScrollProgress';
 import { Navbar } from './components/Navbar';
@@ -22,6 +23,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className="min-h-screen bg-[#F8F6EF] text-[#252822] flex flex-col">
+        <Analytics />
         <LoadingScreen onComplete={handleIntroComplete} />
         <ScrollProgress />
 
