@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#214D37"/>
+  <rect x="5" y="5" width="54" height="54" rx="10" stroke="#B28A45" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="11" y="42" fill="#F8F6EF" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-weight="700" font-size="28" letter-spacing="-0.04em">NT</text>
+  <circle cx="51" cy="39" r="3.5" fill="#B28A45"/>
+</svg>
